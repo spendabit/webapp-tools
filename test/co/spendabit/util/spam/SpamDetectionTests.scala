@@ -504,6 +504,19 @@ class SpamDetectionTests extends FunSuite {
       "Want to see more visitors to spendabit.co with our Organic Website Traffic service?\n" +
         "Try here:  https://rb.gy/p82gvr")
 
+    assertDetectedAsSpam(
+      from = "Elisabeth <elisabethloftus926@live.fr>",
+      // company = "Sepco Online Bill duplicate bill download & Loftus Ltd",
+      """
+        |Good day very cool web site!! Guy .. Excellent .. Wonderful ..
+        |I will bookmark your website and take the feeds additionally?
+        |I'm satisfied to seek out numerous helpful info
+        |here within the publish, we'd like work out more techniques on this
+        |regard, thanks for sharing. . . . . .
+        |
+        |Also visit my page ... <a href="https://sepco-online-bill.com">check electricity bill</a>
+      """.stripMargin.trim)
+
     pending
 
     assertDetectedAsSpam(
