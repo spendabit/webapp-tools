@@ -234,6 +234,8 @@ package object spam {
         0
     }),
 
+    Strategy("has HTML link", { m => if (m.body.contains("<a href=")) 1.5 else 0.0 }),
+
     // This would include, for example, a message that starts with "Hi there", without a
     // comma at the end of the line.
     Strategy("has salutation or closing with no punctuation", { m =>
